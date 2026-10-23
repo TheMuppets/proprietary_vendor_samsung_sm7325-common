@@ -10472,7 +10472,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libSemDataProps",
+    name: "libVendorSemDataProps",
     owner: "samsung",
     strip: {
         none: true,
@@ -10480,7 +10480,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libSemDataProps.so",
+                "proprietary/vendor/lib64/libVendorSemDataProps.so",
             ],
             shared_libs: [
                 "liblog",
@@ -10497,7 +10497,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libSemTelephonyProps",
+    name: "libVendorSemTelephonyProps",
     owner: "samsung",
     strip: {
         none: true,
@@ -10505,7 +10505,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libSemTelephonyProps.so",
+                "proprietary/vendor/lib64/libVendorSemTelephonyProps.so",
             ],
             shared_libs: [
                 "liblog",
@@ -11893,8 +11893,9 @@ cc_prebuilt_library_shared {
                 "libz",
                 "libutils",
                 "libjsoncpp",
-                "libSemTelephonyProps",
-                "libSemDataProps",
+                "libVendorSemTelephonyProps",
+                "libVendorSemDataProps",
+                "libprotobuf-cpp-full-3.9.1-vendorcompat",
                 "libvkmanager_vendor",
                 "libengmode_client",
                 "libhidlbase",
@@ -11909,14 +11910,12 @@ cc_prebuilt_library_shared {
                 "libdsutils",
                 "librmnetctl",
                 "libconfigdb",
-                "libperipheral_client",
                 "libqmi_cci",
                 "libqmi_client_helper",
                 "libqmi_common_so",
                 "libqmi_encdec",
                 "libdiag",
                 "libc++",
-                "libprotobuf-cpp-full-3.9.1-vendorcompat",
                 "libc",
                 "libm",
                 "libdl",
